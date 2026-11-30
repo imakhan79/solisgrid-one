@@ -1,0 +1,6 @@
+.next
+.local-db
+node_modules
+*.tsbuildinfo
+.env*
+!.env.example
